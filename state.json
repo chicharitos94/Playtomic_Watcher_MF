@@ -1,10 +1,8 @@
 {
  "chat_id": "1886176810",
  "events": {
-  "competitions/tournaments|Friday, December 11 | 07:00h|Sunrise Smash": false,
-  "competitions/tournaments|Friday, December 18 | 19:30h|elPadelinas – Queens of the Court (All Levels)": false,
   "competitions/tournaments|Tuesday, December 15 | 07:00h|Sunrise Smash": false
  },
- "last_check": "09.12. 08:50",
+ "last_check": "09.12. 14:33",
  "tg_offset": 552865064
 }
