@@ -1,8 +1,25 @@
 {
  "chat_id": "1886176810",
  "events": {
-  "competitions/tournaments|Tuesday, December 15 | 07:00h|Sunrise Smash": false
+  "academy/public-classes|Friday, January 08 | 11:00h|Beginner Group Training": false,
+  "competitions/tournaments|Friday, January 08 | 07:00h|Sunrise Smash": false,
+  "competitions/tournaments|Friday, January 08 | 18:30h|elPadelinas – Queens of the Court (All Levels)": false,
+  "competitions/tournaments|Friday, January 15 | 07:00h|Sunrise Smash": false,
+  "competitions/tournaments|Friday, January 22 | 07:00h|Sunrise Smash": false,
+  "competitions/tournaments|Friday, January 22 | 18:30h|elPadelinas – Queens of the Court (Intermed.)": false,
+  "competitions/tournaments|Saturday, January 02 | 09:00h|Neujahrs-Mexicano – Intermediate ✨": false,
+  "competitions/tournaments|Saturday, January 09 | 09:00h|Mexicano – Intermediate": false,
+  "competitions/tournaments|Saturday, January 16 | 09:00h|Mexicano – Intermediate": false,
+  "competitions/tournaments|Saturday, January 23 | 09:00h|Mexicano – Intermediate": false,
+  "competitions/tournaments|Saturday, January 30 | 09:00h|Mexicano – Intermediate": false,
+  "competitions/tournaments|Thursday, January 07 | 18:30h|Mexicano – Beginner": false,
+  "competitions/tournaments|Thursday, January 14 | 18:30h|Mexicano – Beginner": false,
+  "competitions/tournaments|Thursday, January 21 | 18:30h|Mexicano – Beginner": false,
+  "competitions/tournaments|Thursday, January 28 | 19:30h|Mexicano – Beginner": false,
+  "competitions/tournaments|Tuesday, December 15 | 07:00h|Sunrise Smash": false,
+  "competitions/tournaments|Tuesday, January 05 | 19:00h|elPadElite – Champs of the Court": false,
+  "competitions/tournaments|Tuesday, January 19 | 18:30h|elPadElite – Champs of the Court": false
  },
- "last_check": "11.12. 14:43",
+ "last_check": "11.12. 20:31",
  "tg_offset": 552865064
 }
