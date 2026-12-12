@@ -12,7 +12,6 @@
   "competitions/tournaments|Saturday, January 16 | 09:00h|Mexicano – Intermediate": false,
   "competitions/tournaments|Saturday, January 23 | 09:00h|Mexicano – Intermediate": false,
   "competitions/tournaments|Saturday, January 30 | 09:00h|Mexicano – Intermediate": false,
-  "competitions/tournaments|Thursday, January 07 | 18:30h|Mexicano – Beginner": false,
   "competitions/tournaments|Thursday, January 14 | 18:30h|Mexicano – Beginner": false,
   "competitions/tournaments|Thursday, January 21 | 18:30h|Mexicano – Beginner": false,
   "competitions/tournaments|Thursday, January 28 | 19:30h|Mexicano – Beginner": false,
@@ -20,6 +19,6 @@
   "competitions/tournaments|Tuesday, January 05 | 19:00h|elPadElite – Champs of the Court": false,
   "competitions/tournaments|Tuesday, January 19 | 18:30h|elPadElite – Champs of the Court": false
  },
- "last_check": "11.12. 20:31",
+ "last_check": "12.12. 02:38",
  "tg_offset": 552865064
 }
