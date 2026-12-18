@@ -2,7 +2,6 @@
  "chat_id": "1886176810",
  "events": {
   "academy/public-classes|Friday, January 08 | 11:00h|Beginner Group Training": false,
-  "competitions/tournaments|Friday, December 18 | 19:30h|elPadelinas – Queens of the Court (All Levels)": false,
   "competitions/tournaments|Friday, January 08 | 07:00h|Sunrise Smash": false,
   "competitions/tournaments|Friday, January 15 | 07:00h|Sunrise Smash": false,
   "competitions/tournaments|Friday, January 22 | 07:00h|Sunrise Smash": false,
@@ -16,6 +15,6 @@
   "competitions/tournaments|Tuesday, January 12 | 07:00h|Sunrise Smash": false,
   "competitions/tournaments|Tuesday, January 19 | 07:00h|Sunrise Smash": false
  },
- "last_check": "17.12. 21:44",
+ "last_check": "18.12. 04:04",
  "tg_offset": 552865064
 }
